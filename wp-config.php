@@ -20,13 +20,13 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'koshaorganic_wpdb' );
+define( 'DB_NAME', 'koshaorganic' );
 
 /** Database username */
-define( 'DB_USER', 'koshaorganic_wpdbun' );
+define( 'DB_USER', 'root' );
 
 /** Database password */
-define( 'DB_PASSWORD', 'ko.wp@dbpwd1' );
+define( 'DB_PASSWORD', '' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
